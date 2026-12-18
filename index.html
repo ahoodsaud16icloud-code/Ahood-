@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عهود الحصان | About me</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8f6f8;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #ece9ee;
+      --shadow: 0 10px 25px rgba(17, 24, 39, 0.05);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Cairo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 24px 16px 40px;
+    }
+
+    .container {
+      max-width: 560px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero {
+      text-align: center;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 32px;
+      font-weight: 800;
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .section-title {
+      text-align: center;
+      margin: 0 0 14px;
+      font-size: 24px;
+      font-weight: 800;
+    }
+
+    .bio-box {
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      text-align: center;
+      line-height: 1.9;
+      font-size: 16px;
+      color: #1f2937;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .tile {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 16px 14px;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .tile:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(17, 24, 39, 0.08);
+    }
+
+    .icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      font-size: 24px;
+      flex-shrink: 0;
+      color: #fff;
+    }
+
+    .g-pink   { background: linear-gradient(135deg, #ec4899, #f59e0b); }
+    .g-purple { background: linear-gradient(135deg, #8b5cf6, #ec4899); }
+    .g-blue   { background: linear-gradient(135deg, #0ea5e9, #2563eb); }
+    .g-green  { background: linear-gradient(135deg, #10b981, #06b6d4); }
+
+    .tile-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <!-- البطاقة العلوية -->
+    <section class="card hero">
+      <h1>عهود الحصان</h1>
+      <p>معلمة مراحل ابتدائية ومتوسطة، أؤمن بأن التعلم التفاعلي يصنع أثرًا مستدامًا.</p>
+    </section>
+
+    <!-- الهوية المهنية -->
+    <section class="card">
+      <h2 class="section-title">الهوية المهنية</h2>
+      <div class="bio-box">
+        أبني تجربتي التعليمية على الصف المقلوب، وتنمية مهارات التفكير العليا، وتوظيف التقويم التفاعلي مثل تغريدة العبور والنماذج المحاكية لنافس، مع تنظيم الشواهد والباركودات بوضوح.
+      </div>
+    </section>
+
+    <!-- البطاقات / الروابط -->
+    <section class="grid">
+      <a class="tile" href="رابط_ملف_الانجاز" target="_blank" rel="noopener">
+        <span class="icon g-pink">📁</span>
+        <span class="tile-title">ملف الإنجاز والباركود</span>
+      </a>
+
+      <a class="tile" href="رابط_الصف_المقلوب" target="_blank" rel="noopener">
+        <span class="icon g-purple">🔄</span>
+        <span class="tile-title">الصف المقلوب</span>
+      </a>
+
+      <a class="tile" href="رابط_نافس" target="_blank" rel="noopener">
+        <span class="icon g-blue">📝</span>
+        <span class="tile-title">نماذج نافس والتفكير</span>
+      </a>
+
+      <a class="tile" href="رابط_تغريدة_العبور" target="_blank" rel="noopener">
+        <span class="icon g-green">💬</span>
+        <span class="tile-title">تغريدة العبور والإثراء</span>
+      </a>
+    </section>
+
+    <footer>© جميع الحقوق محفوظة — عهود الحصان</footer>
+  </main>
+</body>
+</html>
